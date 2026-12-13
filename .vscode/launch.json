@@ -1,0 +1,391 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "stringsplit",
+            "request": "launch",
+            "mainClass": "DA_LAB.DA_LAB.stringsplit",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "kRotate",
+            "request": "launch",
+            "mainClass": "DA_LAB.DA_LAB.kRotate",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "Transform",
+            "request": "launch",
+            "mainClass": "DA_LAB.DA_LAB.Transform",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "RotateS1",
+            "request": "launch",
+            "mainClass": "DA_LAB.DA_LAB.RotateS1",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "Palindrom",
+            "request": "launch",
+            "mainClass": "DA_LAB.DA_LAB.Palindrom",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "Rev",
+            "request": "launch",
+            "mainClass": "DA_LAB.DA_LAB.Rev",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "ReverseKChunk",
+            "request": "launch",
+            "mainClass": "DA_LAB.DA_LAB.ReverseKChunk",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "ReverseK",
+            "request": "launch",
+            "mainClass": "DA_LAB.DA_LAB.ReverseK",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "SplitExample",
+            "request": "launch",
+            "mainClass": "DA_LAB.DA_LAB.SplitExample",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "FirstAndLastcharacter",
+            "request": "launch",
+            "mainClass": "DA_LAB.FirstAndLastcharacter",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "ASCIANGE",
+            "request": "launch",
+            "mainClass": "DA_LAB.ASCIANGE",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "InsertNumberInString",
+            "request": "launch",
+            "mainClass": "DA_LAB.InsertNumberInString",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "SwapWithImmediateBottom",
+            "request": "launch",
+            "mainClass": "DA_LAB.SwapWithImmediateBottom",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "swapksuubarray",
+            "request": "launch",
+            "mainClass": "DA_LAB.swapksuubarray",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "swapKelementfrommatrixrow",
+            "request": "launch",
+            "mainClass": "DA_LAB.swapKelementfrommatrixrow",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "q24",
+            "request": "launch",
+            "mainClass": "DA_LAB.q24",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "Matrix",
+            "request": "launch",
+            "mainClass": "DA_LAB.Matrix",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "meanMedianMode",
+            "request": "launch",
+            "mainClass": "DA_LAB.meanMedianMode",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "MatrixadditionMultiplication",
+            "request": "launch",
+            "mainClass": "DA_LAB.MatrixadditionMultiplication",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "largestNumberInString",
+            "request": "launch",
+            "mainClass": "largestNumberInString",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "BST",
+            "request": "launch",
+            "mainClass": "BST",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "BuildBST",
+            "request": "launch",
+            "mainClass": "BuildBST",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "IdenticalSubtree",
+            "request": "launch",
+            "mainClass": "IdenticalSubtree",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "empty",
+            "request": "launch",
+            "mainClass": "empty",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "Binarytree",
+            "request": "launch",
+            "mainClass": "Binarytree",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "hello",
+            "request": "launch",
+            "mainClass": "GreedyAlgorithm.hello",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "Solution",
+            "request": "launch",
+            "mainClass": "GreedyAlgorithm.Solution",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "FractionalKnapsack",
+            "request": "launch",
+            "mainClass": "GreedyAlgorithm.FractionalKnapsack",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "ActivitySelection",
+            "request": "launch",
+            "mainClass": "GreedyAlgorithm.ActivitySelection",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "Inheritance4b",
+            "request": "launch",
+            "mainClass": "DEQUE.Inheritance4b",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "C",
+            "request": "launch",
+            "mainClass": "DEQUE.C",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "Person3b",
+            "request": "launch",
+            "mainClass": "DEQUE.Person3b",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "Person3b",
+            "request": "launch",
+            "mainClass": "Person3b",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "Person",
+            "request": "launch",
+            "mainClass": "DEQUE.Person",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "DequeUsingJCF",
+            "request": "launch",
+            "mainClass": "DEQUE.DequeUsingJCF",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "QueueReversal",
+            "request": "launch",
+            "mainClass": "QueueReversal",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "Interleave",
+            "request": "launch",
+            "mainClass": "Interleave",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "QueueUsiStack",
+            "request": "launch",
+            "mainClass": "QueueUsiStack",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "QueueLinkedlist",
+            "request": "launch",
+            "mainClass": "QueueLinkedlist",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "CircularQueue",
+            "request": "launch",
+            "mainClass": "CircularQueue",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "QQ",
+            "request": "launch",
+            "mainClass": "QQ",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "leetcode",
+            "request": "launch",
+            "mainClass": "leetcode",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "bitwise",
+            "request": "launch",
+            "mainClass": "bitwise",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "stringBuilder",
+            "request": "launch",
+            "mainClass": "stringBuilder",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "string",
+            "request": "launch",
+            "mainClass": "string",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "largestnumber",
+            "request": "launch",
+            "mainClass": "largestnumber",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "binarytodecimal",
+            "request": "launch",
+            "mainClass": "binarytodecimal",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "primeinrange",
+            "request": "launch",
+            "mainClass": "primeinrange",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "primenumber2",
+            "request": "launch",
+            "mainClass": "primenumber2",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "promotion",
+            "request": "launch",
+            "mainClass": "promotion",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "primenumber",
+            "request": "launch",
+            "mainClass": "primenumber",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "type": "java",
+            "name": "areaofcirle",
+            "request": "launch",
+            "mainClass": "areaofcirle",
+            "projectName": "java lab_41935a42"
+        },
+        {
+            "name": "Attach to Chrome",
+            "port": 9222,
+            "request": "attach",
+            "type": "chrome",
+            "webRoot": "${workspaceFolder}"
+        },
+        {
+            "name": "Attach to Port",
+            "type": "jdk",
+            "request": "attach",
+            "hostName": "localhost",
+            "port": "8000"
+        },
+        {
+            "type": "jdk",
+            "request": "launch",
+            "name": "Launch Java App"
+        }
+    ]
+}

@@ -1,0 +1,1 @@
+{"name":"Local: Matrix","url":"/Users/utkarsh/java lab/DA_LAB/Matrix.java","tests":[{"id":1757929569135,"input":"4\n4\n1 2 3 4 \n5 6 7 8\n9 10 11 12\n1 2 3 4","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/utkarsh/java lab/DA_LAB/Matrix.java","group":"local","local":true}

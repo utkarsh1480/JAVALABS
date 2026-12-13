@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            font-weight: 500;
+            font-family: sans-serif;
+            background-color: green;
+        }
+        .txt{
+            margin-left: 50px;
+            margin-top: 10px;
+            background-color: white;
+        }
+        .box {
+            background-color: greenyellow;
+        }
+       .area{
+        height: 100px;
+        width: 400px;
+        
+       }
+       #pet-select {
+        width: 150px;
+       }
+       .img{
+        height: 20px;
+        width: 50px;
+       }
+    </style>
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
+    rel="stylesheet"
+/>
+</head>
+<body>
+    <h3> Step 1 : Your detail </h3>
+    <div class="box">
+        <label for="txt" class="box" >  Name :</label>
+        
+      <input type="text" placeholder="Enter Username" id="txt" class="txt">
+     <br>
+     <label for="email" class="box">  Email : </label>
+      <input type="email" placeholder="Enter Email" id="email" class="txt">
+      <br>
+     <label for="phone" class="box"> Phone : </label>
+      <input type="email" placeholder="Phone " id="phone" class="txt">
+      <button>Sumit</button>
+    </div>
+    <h3>Step 2 : Delivery Adress</h3>
+    <div class="box">
+        <label for="txtarea" style="text-align: center;" class="box" > Adress</label>
+        <textarea id="txtarea" class="area" style="background-color: white;"></textarea>
+        <br>
+        <label for="num" class="box"> Pin code</label>
+        <input type="number" id="num" class="txt" placeholder="Enter pin code">
+        <br>
+        <label for="pet-select" class="box"> Country</label>
+        <select name="pets" id="pet-select" class="txt">
+            <option value="None">Select country</option>
+            <option value="dog">India</option>
+            <option value="cat">Japan</option>
+            <option value="hamster">China</option>
+            <option value="parrot">USA</option>
+            <option value="spider">Franch</option>
+            <option value="goldfish">Russia</option>
+          </select>
+          
+    </div>
+    <h3>Step 3 : Card detail</h3>
+    <div class="box">
+        <h3>Card type</h3>
+        <input type="checkbox" id="card">
+        <label for="card"  class="box"> <img src="https://www.seekpng.com/png/detail/136-1366945_mastercard-logo-png-logo-visa-mastercard-png.png" alt="Mastercard Logo Png - Logo Visa Mastercard Png@seekpng.com" class="img">   Visa</label>
+        <input type="checkbox" id="amex">
+        <label for="amex" class="box"><i class="ri-bank-card-fill"></i>   Amex</label>
+        <input type="checkbox" id="master">
+        <label for="master" class="box"><i class="ri-bank-card-fill"></i>   Amex</label>
+        <br>
+
+        <label for="detail" class="box"> Card detail</label>
+        <input type="number" id="detail" class="txt" >
+        <br>
+        <label for="code" class="box"> Security code</label>
+        <input type="number" id="code" class="txt" >
+        <br>
+        <label for="name" class="box"> Name on Card</label>
+        <input type="text" id="name" class="txt" >
+        <br>
+    </div>
+    <script>
+        let detai = document.querySelector(button);
+        detai.addEventListener("click", function{
+            let name document.querySelector()
+        })
+    </script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+.flexbox{
+    display: flex; 
+    flex-direction: column;
+    justify-content: flex-end;
+    height: 600px;
+    border: 2px solid black;
+    /* flex-wrap: wrap-reverse; */
+    align-items: baseline ;
+    flex-wrap: no-wrap;
+   
+
+    
+}
+.flexbox div{
+    height: 150px;
+    width: 200px;
+    border: 2px solid black;
+    text-align: center;
+    align-self: flex-end;
+    flex-basis: 3px;
+   
+} 
+p+p {
+
+    color: red;
+}
+.button:active{ 
+    color: red;
+    background-color: green;
+
+
+}
+p:active{
+    font-size: large;
+}

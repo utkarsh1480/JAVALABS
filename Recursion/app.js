@@ -1,0 +1,10 @@
+let a = 10; 
+console.log(a);
+let a = 11;
+console.log(a);
+var b =  20;
+console.log(b);
+const c =12;
+console.log(c);
+c = 12;
+console.log(c);
